@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.idea/
+*.suo
+*.user
+*.pdb
+*.zip
+*.exe
+settings.json*
+publish/
